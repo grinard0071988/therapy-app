@@ -45,7 +45,7 @@ $apiMessages = array_map(fn($m) => ["role" => $m['role'], "content" => $m['conte
 $ANTHROPIC_API_KEY =  $config['ANTHROPIC_API_KEY']; // set this in your environment, never hardcode it
 
 $payload = json_encode([
-    "model"      => " claude-sonnet-4-6",
+    "model"      => "claude-sonnet-4-6",
     "max_tokens" => 1000,
     "system"     => $counselor['system_prompt'],
     "messages"   => $apiMessages,
